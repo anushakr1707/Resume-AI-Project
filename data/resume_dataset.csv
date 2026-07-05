@@ -1,0 +1,75 @@
+resume_text,job_role
+"Python Java SQL HTML CSS Git Docker",Software Engineer
+"Python Pandas NumPy Scikit-learn Machine Learning SQL Statistics",Data Scientist
+"Java Spring Boot SQL Hibernate REST API Microservices Git",Backend Developer
+"HTML CSS JavaScript React Redux Git Figma",Frontend Developer
+"Python TensorFlow Keras Deep Learning Computer Vision NLP",AI Engineer
+"AWS Docker Kubernetes Jenkins CI/CD Linux Bash Terraform",DevOps Engineer
+"Excel SQL Power BI Tableau Data Analysis Statistics Reporting",Data Analyst
+"Python Django Flask PostgreSQL REST API Git Redis",Backend Developer
+"React Node.js MongoDB Express JavaScript HTML CSS Git",Full Stack Developer
+"Python NLP Hugging Face Transformers PyTorch BERT Text Classification",AI Engineer
+"SQL Python Statistics Pandas Matplotlib Tableau Data Visualization",Data Analyst
+"Java Android Kotlin Mobile Development REST API Firebase",Mobile Developer
+"Python Selenium TestNG Automation QA Pytest Java Testing",QA Engineer
+"C++ Data Structures Algorithms System Design Java OOP Git",Software Engineer
+"AWS Azure Cloud Terraform Ansible Docker Linux Infrastructure",Cloud Engineer
+"Selenium Java TestNG Automation Testing QA Manual Testing JIRA",QA Engineer
+"Playwright TypeScript API Testing REST Assured Postman CI/CD",QA Engineer
+"Selenium WebDriver Java POM Framework TestNG Regression Testing",QA Engineer
+"Python Automation Testing Pytest Selenium BDD Cucumber Jenkins",QA Engineer
+"Java Selenium TestNG Maven Jenkins JIRA Bug Tracking QA",QA Engineer
+"Manual Testing Test Cases JIRA Selenium Automation Regression",QA Engineer
+"API Testing Postman REST Assured Java TestNG Automation",QA Engineer
+"Katalon Studio Selenium Java Automation Framework TestNG QA",QA Engineer
+"Python Machine Learning Deep Learning TensorFlow Keras NLP Research",AI Engineer
+"PyTorch Computer Vision CNN RNN LSTM Python Research AI",AI Engineer
+"Hugging Face BERT GPT Transformers NLP Python Fine-tuning",AI Engineer
+"Java Spring Microservices Kubernetes Docker SQL REST API Maven",Backend Developer
+"Node.js Express MongoDB REST API JavaScript Git Docker SQL",Backend Developer
+"Python FastAPI PostgreSQL Docker Git REST API Microservices",Backend Developer
+"PHP Laravel MySQL REST API Git HTML CSS JavaScript",Backend Developer
+"React Angular Vue.js HTML CSS JavaScript TypeScript Git",Frontend Developer
+"JavaScript TypeScript React Redux HTML CSS Webpack Git",Frontend Developer
+"Vue.js HTML CSS JavaScript REST API Git Bootstrap",Frontend Developer
+"Next.js React JavaScript HTML CSS Tailwind Git",Frontend Developer
+"React Native JavaScript Mobile iOS Android REST API Git",Mobile Developer
+"Swift iOS Xcode Mobile Development REST API Firebase Git",Mobile Developer
+"Kotlin Android Java REST API Firebase Mobile Git",Mobile Developer
+"Flutter Dart Mobile iOS Android REST API Git",Mobile Developer
+"AWS EC2 S3 Lambda Docker Kubernetes Jenkins CI/CD Terraform",DevOps Engineer
+"Azure DevOps Docker Kubernetes Jenkins CI/CD Linux Bash",DevOps Engineer
+"GCP Kubernetes Docker Jenkins Terraform Linux Ansible CI/CD",DevOps Engineer
+"Linux Bash Docker Jenkins AWS CI/CD Monitoring Grafana",DevOps Engineer
+"SQL MySQL PostgreSQL Oracle Database Administration ETL",Data Analyst
+"Power BI Tableau Excel SQL Python Data Visualization Reporting",Data Analyst
+"SQL Excel Python Pandas Statistics Data Analysis Reporting",Data Analyst
+"Tableau Power BI SQL Excel Statistics Business Intelligence",Data Analyst
+"R Python Statistics Machine Learning SQL Data Science",Data Scientist
+"Python Pandas Scikit-learn SQL Feature Engineering ML Models",Data Scientist
+"Machine Learning Python SQL TensorFlow Statistics Research",Data Scientist
+"Deep Learning NLP Python TensorFlow Keras SQL Research",Data Scientist
+"Java Python Algorithms Data Structures OOP Design Patterns Git",Software Engineer
+"C++ Python Algorithms System Design OOP Git Linux",Software Engineer
+"Go Python Java Microservices Docker Kubernetes SQL Git",Software Engineer
+"Python JavaScript Full Stack Django React SQL Git Docker",Full Stack Developer
+"Java Spring React SQL Docker Git Microservices REST API",Full Stack Developer
+"MEAN Stack MongoDB Express Angular Node.js JavaScript Git",Full Stack Developer
+"Solidity Ethereum Blockchain Smart Contracts Python Web3 Crypto",Blockchain Developer
+"Network Security Firewall Linux Python Cybersecurity CCNA",Network Engineer
+"AutoCAD SolidWorks MATLAB Manufacturing Mechanical Design CAD",Mechanical Engineer
+"MATLAB Circuit Design AutoCAD PLC Electrical Engineering SCADA",Electrical Engineer
+"SAP ABAP ERP SAP FICO SAP MM Business Analysis",SAP Developer
+"Hadoop Spark Hive SQL Big Data ETL Python Scala",Data Engineer
+"Apache Spark Kafka Hadoop SQL Python Big Data Pipeline",Data Engineer
+"ETL SQL Python Informatica Data Warehouse Big Data Pipeline",Data Engineer
+"Selenium Java QA Testing Automation TestNG BDD JIRA Agile",QA Engineer
+"Cypress JavaScript Automation Testing QA REST API Git CI/CD",QA Engineer
+"Performance Testing JMeter LoadRunner QA SQL Java Automation",QA Engineer
+"Security Testing OWASP Penetration Testing QA Python Burp Suite",QA Engineer
+"Python Selenium QA Automation Pytest BDD Jenkins REST API",QA Engineer
+"Java TestNG Selenium WebDriver QA Automation Maven POM JIRA",QA Engineer
+"REST API Postman Newman QA Automation Java JavaScript Testing",QA Engineer
+"Appium Mobile Testing Android iOS Java Selenium Automation QA",QA Engineer
+"SQL Database Testing QA ETL Testing Data Validation Python",QA Engineer
+"Agile Scrum QA Testing JIRA Manual Testing Test Cases Regression",QA Engineer

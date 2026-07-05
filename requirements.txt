@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+streamlit
+PyPDF2
+nltk
+matplotlib
+seaborn
+openai
